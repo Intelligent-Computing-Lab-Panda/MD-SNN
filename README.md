@@ -105,10 +105,10 @@ After preprocessing, set `--data_path` to the parent directory containing the `N
 If you find MD-SNN useful or relevant to your research, please kindly cite our paper:
 
 ```bibtex
-@inproceedings{lee2026mdsnn,
+@article{lee2025md,
   title={MD-SNN: Membrane Potential-aware Distillation on Quantized Spiking Neural Network},
   author={Lee, Donghyun and Moitra, Abhishek and Kim, Youngeun and Yin, Ruokai and Panda, Priyadarshini},
-  booktitle={Design, Automation and Test in Europe Conference (DATE)},
-  year={2026}
+  journal={arXiv preprint arXiv:2512.04443},
+  year={2025}
 }
 ```
