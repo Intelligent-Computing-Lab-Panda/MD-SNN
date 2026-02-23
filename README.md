@@ -19,14 +19,14 @@ spikingjelly  # for N-Caltech101 data preprocessing
 ## File Structure
 
 ```
-├── main.py                     # Training & evaluation entry point
-├── distiller.py                # Membrane-aware distillation module (Eq. 5-6)
-├── load_settings.py            # Model/dataset configuration
-├── data_loader.py              # N-Caltech101 dataset loader
-├── quantization.py             # Quantization functions (Eq. 3-4)
+├── main.py                    
+├── distiller.py               
+├── load_settings.py           
+├── data_loader.py              
+├── quantization.py             
 └── models/
-    ├── MS_ResNet.py            # Full-precision Spiking ResNet (teacher)
-    └── Quan_MS_ResNet.py       # Quantized Spiking ResNet (student)
+    ├── MS_ResNet.py            
+    └── Quan_MS_ResNet.py      
 ```
 
 ## Usage
